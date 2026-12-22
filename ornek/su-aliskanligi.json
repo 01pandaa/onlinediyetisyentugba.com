@@ -1,0 +1,11 @@
+{
+  "kicker": "Günlük alışkanlık",
+  "title": "Su içmeyi kolaylaştıran 3 alışkanlık",
+  "subtitle": "Küçük adımlar, kalıcı düzen",
+  "points": [
+    {"title": "Güne suyla başla", "body": "Uyanınca bir bardak su iç. Telefona bakmadan önce."},
+    {"title": "Suyu gözünün önünde tut", "body": "Masanda ve çantanda dolu bir şişe olsun."},
+    {"title": "Her öğüne bir bardak ekle", "body": "Yemekten önce ya da yemekle birlikte bir bardak su."}
+  ],
+  "closing": {"title": "Susamayı bekleme, suyu gününe yay.", "cta": "Kaydet ve bugün başla"}
+}

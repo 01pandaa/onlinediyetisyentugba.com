@@ -1,0 +1,16 @@
+{
+  "slug": "dengeli-tabak",
+  "kicker": "Beslenme rehberi",
+  "title": "Dengeli tabak nasıl kurulur?",
+  "subtitle": "Kalori saymadan, 4 adımda",
+  "points": [
+    {"title": "Tabağın yarısı sebze", "body": "Salata, zeytinyağlı ya da ızgara sebze. Renk çeşitlendikçe aldığın lif, vitamin ve mineral de çeşitlenir."},
+    {"title": "Çeyreği protein", "body": "Yumurta, tavuk, balık, et, kurubaklagil ya da yoğurt. Protein, öğünün seni daha uzun süre tok tutmasına yardım eder."},
+    {"title": "Çeyreği tam tahıl", "body": "Bulgur, tam buğday ekmeği, yulaf ya da esmer pirinç. Lifli karbonhidratlar kan şekerinin daha dengeli seyretmesine destek olur."},
+    {"title": "Yanına sağlıklı yağ ve su", "body": "Bir tatlı kaşığı zeytinyağı, birkaç ceviz ya da zeytin. İçecek olarak ilk tercih su olsun."}
+  ],
+  "closing": {
+    "title": "Her öğünde tek soru: Tabağımda sebze, protein ve tam tahıl var mı?",
+    "cta": "Kaydet, bir sonraki öğününde dene"
+  }
+}
