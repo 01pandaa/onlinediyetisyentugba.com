@@ -1,0 +1,11 @@
+{
+  "kicker": "Yeni yıl",
+  "title": "Yeni yıla 3 küçük beslenme adımı",
+  "subtitle": "Büyük kararlar değil, küçük alışkanlıklar",
+  "points": [
+    {"title": "Her öğüne bir sebze ekle", "body": "Çorba, salata ya da zeytinyağlı. Hangisi kolayına gelirse."},
+    {"title": "Kuru baklagile yer aç", "body": "Mercimek, nohut ve kuru fasulye haftalık menünde olsun."},
+    {"title": "Her gün biraz hareket et", "body": "Kısa bir yürüyüş de sayılır. Sevdiğin hareketi seç."}
+  ],
+  "closing": {"title": "Tek bir adım seç, alışınca yenisini ekle.", "cta": "Kaydet ve bu hafta başla"}
+}

@@ -1,0 +1,13 @@
+{
+  "kicker": "Kış tarifi",
+  "title": "Sebzeli kırmızı mercimek çorbası",
+  "subtitle": "Tek tencerede, sıcacık bir kış klasiği",
+  "points": [
+    {"title": "Malzemeler", "label": "•", "items": ["1 su bardağı kırmızı mercimek", "1 kuru soğan, 1 havuç, 1 patates", "1 yemek kaşığı zeytinyağı", "6 su bardağı sıcak su", "Tuz, karabiber, kimyon", "Servis için limon"]},
+    {"title": "Sebzeleri kavur", "body": "Soğanı, havucu ve patatesi küp küp doğra. Tencerede zeytinyağıyla birkaç dakika çevir."},
+    {"title": "Mercimeği ekle", "body": "Yıkadığın mercimeği ve sıcak suyu ekle. Kaynayınca ocağı kıs, sebzeler yumuşayana kadar pişir."},
+    {"title": "Blenderdan geçir", "body": "Çorbayı pürüzsüz olana kadar ez. Tuzunu ve baharatlarını ekleyip bir taşım daha kaynat."},
+    {"title": "Limonla servis et", "body": "Üzerine limon sık. Yanına salata ve bir dilim tam buğday ekmeği yakışır."}
+  ],
+  "closing": {"title": "Mercimek ve sebze aynı tencerede: kış akşamları için pratik bir öğün.", "cta": "Kaydet, bu hafta dene"}
+}

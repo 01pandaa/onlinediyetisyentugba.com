@@ -1,0 +1,13 @@
+{
+  "kicker": "Yılbaşı sofrası",
+  "title": "Yılbaşı sofrasında dengeyi korumanın 5 yolu",
+  "subtitle": "Yasak yok, keyif var",
+  "points": [
+    {"title": "Gün içinde öğün atlama", "body": "Akşama yer açmak için aç kalma. Olağan öğünlerini ye; sofraya çok aç oturmazsan seçimlerin kolaylaşır."},
+    {"title": "Tabağına sebze ekle", "body": "Salata, zeytinyağlı ya da fırın sebzeler sofrada yer alsın. Tabağına önce onlardan almayı dene."},
+    {"title": "Yavaş ye, tadını çıkar", "body": "Sevdiğin lezzetlerden küçük porsiyonlarla tat. Lokmaları iyi çiğne, ara ara çatalını bırak."},
+    {"title": "Suyu unutma", "body": "Masada su bulunsun. Şekerli içecekler yerine ilk tercihin su olsun."},
+    {"title": "Sofra yalnızca yemek değil", "body": "Sohbetin ve sevdiklerinle geçirdiğin zamanın keyfini çıkar. Yemek, gecenin sadece bir parçası."}
+  ],
+  "closing": {"title": "Tek bir akşam yemeği düzenini bozmaz. Keyifle ye, ertesi gün olağan öğünlerine dön.", "cta": "Kaydet, sofrada hatırla"}
+}
